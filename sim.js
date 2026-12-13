@@ -284,7 +284,7 @@ function setMapFrom(c){W.fill(0);TR.fill(0);
  SPW.length=0;for(const q of (c.s||[]))SPW.push(q);
  let guard=0;while(SPW.length<12&&FREE.length&&guard++<5000)SPW.push(FREE[Math.floor(Math.random()*FREE.length)]);
  for(const k in PM)delete PM[k];LV.length=0;WV.length=0;BV.length=0;}
-S.start=()=>{if(window.icCustomMap)setMapFrom(window.icCustomMap);S.ph="count";S.cnt=3.99;S.gt=0;S.zone=ZR};
+S.start=()=>{if(typeof window!=="undefined"&&window.icCustomMap)setMapFrom(window.icCustomMap);S.ph="count";S.cnt=3.99;S.gt=0;S.zone=ZR};
 S.get=id=>S.P.find(q=>q.id==id);
 S.input=(id,i)=>{const p=S.get(id);if(!p||!p.alive||!i)return;p.mx=cl(i.x);p.my=cl(i.y);p.aimA=typeof i.a=="number"&&isFinite(i.a)?i.a:null};
 S.toBot=id=>{const p=S.get(id);if(p){p.bot=true;p.mx=p.my=0}};
